@@ -1,0 +1,15 @@
+[global]
+keyboard = "en-us"
+country = "us"
+timezone = "America/Los_Angeles" # Adjust to your timezone
+root_password = "R00t11441$$kk" # CHANGE THIS
+mailto = "admin@kohorst.net"
+fqdn = "pve2.kohorst.net"
+
+[network]
+source = "from-dhcp"
+
+[disk-setup]
+filesystem = "ext4"
+# Using the Micron Serial from your screenshot for 100% accuracy
+filter.ID_SERIAL_SHORT = "21463444B368"
